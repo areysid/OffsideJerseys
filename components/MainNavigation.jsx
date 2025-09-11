@@ -81,7 +81,7 @@ export default function MainNavigation() {
               </SheetHeader>
 
               <div className="mb-6 flex items-center gap-2">
-                <img src="/logo.jpg" alt="Offside Jerseys" width={40} height={40} />
+                <img src="/Logo/logo.jpg" alt="Offside Jerseys" width={40} height={40} />
                 <span className="text-2xl font-semibold">OFFSIDE JERSEYS</span>
               </div>
 
@@ -176,7 +176,7 @@ export default function MainNavigation() {
 
           <Link href="/" className="flex items-center gap-2">
             <img
-              src="/logo.jpg"
+              src="/Logo/logo.jpg"
               alt="Offside Jerseys"
               width={70}
               height={70}
