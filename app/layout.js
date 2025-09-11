@@ -1,5 +1,7 @@
 import { Geist, Geist_Mono, Inter } from "next/font/google";
 import "./globals.css";
+import MainNavigation from "@/components/MainNavigation";
+import Footer from "@/components/footer";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -15,7 +17,9 @@ export default function RootLayout({ children }) {
       <body
         className={`${inter.className} `}
       >
+        <MainNavigation />
         <main className="min-h-screen">{children}</main>
+        <Footer />
       </body>
     </html>
   );
