@@ -1,3 +1,4 @@
+import FeaturedJerseys from "@/components/FeaturedCollections";
 import FeaturedCollections from "@/components/FeaturedCollections";
 import Features from "@/components/features";
 import Footer from "@/components/footer";
@@ -11,8 +12,8 @@ export default function Home() {
   return (
     <main className="min-h-screen flex-col">
     <Hero />
-    <FeaturedCollections />  
-    
+    {/* <FeaturedCollections />   */}
+    <FeaturedJerseys />
     <JerseyShowcase />
     <HeroSingleImage />
     <ShopByLeague />
