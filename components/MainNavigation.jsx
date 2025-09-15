@@ -67,7 +67,7 @@ export default function MainNavigation() {
     <header className="sticky top-0 z-50 w-full transition-all duration-300 ease-in-out">
 
       {/* ===== TOP BAR ===== */}
-      <div className={`flex items-center justify-between px-4 md:px-10 py-5 bg-gray-900 text-white transition-all duration-300 ease-in-out ${scrolled ? 'hidden md:hidden' : 'block'}`}>
+      <div className={`flex items-center justify-between px-4 md:px-10 py-5 bg-gray-900 text-white transition-all duration-300 ease-in-out ${scrolled ? 'hidden md:hidden' : 'block' }`}>
         <div className="flex items-center justify-between w-full gap-3">
           <Sheet>
             <SheetTrigger asChild>
@@ -244,7 +244,7 @@ export default function MainNavigation() {
       </div>
 
       {/* ===== SECONDARY NAV (STICKY, DESKTOP ONLY) ===== */}
-      <nav className="bg-gray-900 text-white hidden md:block">
+      <nav className="bg-gray-900 text-white hidden md:block transition-all ease-in-out">
         <div className="max-w-7xl mx-auto px-4 md:px-10">
           <ul className="flex items-center gap-6 h-14 text-base font-medium">
 
